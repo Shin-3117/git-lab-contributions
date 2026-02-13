@@ -1,0 +1,24 @@
+{
+  "name": "gitlab-contribution-viewer",
+  "version": "1.0.0",
+  "description": "GitLab contribution data fetcher and visualizer",
+  "main": "fetchContributions.js",
+  "scripts": {
+    "fetch": "node fetchContributions.js",
+    "start": "npm run fetch && npx http-server -p 8080"
+  },
+  "keywords": [
+    "gitlab",
+    "contributions",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
